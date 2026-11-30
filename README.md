@@ -92,6 +92,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0463-island-perimeter](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0463-island-perimeter/) | Easy |
 | [0717-1-bit-and-2-bit-characters](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0717-1-bit-and-2-bit-characters/) | Easy |
 | [0907-sum-of-subarray-minimums](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1470-shuffle-the-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1470-shuffle-the-array/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
@@ -283,6 +284,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
+| [1357-apply-discount-every-n-orders](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -301,6 +303,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0409-longest-palindrome](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0409-longest-palindrome/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2956-find-common-elements-between-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
 ## Divide and Conquer
