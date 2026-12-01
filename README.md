@@ -88,6 +88,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0213-house-robber-ii](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0213-house-robber-ii/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0322-coin-change](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0463-island-perimeter](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0463-island-perimeter/) | Easy |
 | [0717-1-bit-and-2-bit-characters](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0717-1-bit-and-2-bit-characters/) | Easy |
@@ -112,6 +113,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0124-binary-tree-maximum-path-sum](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0213-house-robber-ii](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0213-house-robber-ii/) | Medium |
 | [0279-perfect-squares](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0279-perfect-squares/) | Medium |
+| [0322-coin-change](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 ## Stack
@@ -249,6 +251,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0226-invert-binary-tree](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0226-invert-binary-tree/) | Easy |
 | [0279-perfect-squares](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0279-perfect-squares/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
+| [0322-coin-change](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0322-coin-change/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0463-island-perimeter](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0463-island-perimeter/) | Easy |
 | [0513-find-bottom-left-tree-value](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0513-find-bottom-left-tree-value/) | Medium |
@@ -357,11 +360,13 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0279-perfect-squares/) | Medium |
+| [0322-coin-change](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0416-partition-equal-subset-sum/) | Medium |
 ## Complete Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0279-perfect-squares/) | Medium |
+| [0322-coin-change](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0322-coin-change/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
