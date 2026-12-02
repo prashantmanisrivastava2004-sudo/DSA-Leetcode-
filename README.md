@@ -296,6 +296,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0009-palindrome-number](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0048-rotate-image/) | Medium |
 | [0070-climbing-stairs](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0070-climbing-stairs/) | Easy |
+| [0089-gray-code](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0089-gray-code/) | Medium |
 | [0279-perfect-squares](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0279-perfect-squares/) | Medium |
 | [2235-add-two-integers](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2235-add-two-integers/) | Easy |
 | [2409-count-days-spent-together](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2409-count-days-spent-together/) | Easy |
@@ -321,6 +322,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0089-gray-code](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0089-gray-code/) | Medium |
 | [0190-reverse-bits](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0190-reverse-bits/) | Easy |
 | [0401-binary-watch](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0401-binary-watch/) | Easy |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
@@ -338,6 +340,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0089-gray-code](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0089-gray-code/) | Medium |
 | [0257-binary-tree-paths](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0257-binary-tree-paths/) | Easy |
 | [0401-binary-watch](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0401-binary-watch/) | Easy |
 ## DP on Trees
