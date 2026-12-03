@@ -87,6 +87,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0085-maximal-rectangle](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0085-maximal-rectangle/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+| [0204-count-primes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0204-count-primes/) | Medium |
 | [0213-house-robber-ii](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0213-house-robber-ii/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0322-coin-change](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0322-coin-change/) | Medium |
@@ -297,6 +298,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0048-rotate-image](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0048-rotate-image/) | Medium |
 | [0070-climbing-stairs](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0070-climbing-stairs/) | Easy |
 | [0089-gray-code](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0089-gray-code/) | Medium |
+| [0204-count-primes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0204-count-primes/) | Medium |
 | [0279-perfect-squares](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0279-perfect-squares/) | Medium |
 | [2235-add-two-integers](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2235-add-two-integers/) | Easy |
 | [2409-count-days-spent-together](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2409-count-days-spent-together/) | Easy |
@@ -388,10 +390,12 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0204-count-primes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0204-count-primes/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0204-count-primes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0204-count-primes/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
@@ -411,4 +415,16 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0234-palindrome-linked-list/) | Easy |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0204-count-primes/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0204-count-primes/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0204-count-primes/) | Medium |
 <!---LeetCode Topics End-->
