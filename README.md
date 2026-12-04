@@ -153,6 +153,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [2243-calculate-digit-sum-of-a-string](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2409-count-days-spent-together/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -361,6 +362,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0876-middle-of-the-linked-list](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
