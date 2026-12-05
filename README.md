@@ -130,6 +130,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -153,6 +154,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [2243-calculate-digit-sum-of-a-string](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2409-count-days-spent-together/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -166,6 +168,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0258-add-digits](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0258-add-digits/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3360-stone-removal-game/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
