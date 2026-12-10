@@ -102,6 +102,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [1470-shuffle-the-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1470-shuffle-the-array/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2706-buy-two-chocolates](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2706-buy-two-chocolates/) | Easy |
 | [2956-find-common-elements-between-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
@@ -170,6 +171,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | ------- | ------- |
 | [0258-add-digits](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0258-add-digits/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Queue
@@ -324,6 +326,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0409-longest-palindrome](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0409-longest-palindrome/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2956-find-common-elements-between-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
 ## Divide and Conquer
