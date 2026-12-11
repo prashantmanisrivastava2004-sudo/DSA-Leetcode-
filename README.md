@@ -312,6 +312,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0204-count-primes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0204-count-primes/) | Medium |
 | [0258-add-digits](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0258-add-digits/) | Easy |
 | [0279-perfect-squares](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0279-perfect-squares/) | Medium |
+| [0342-power-of-four](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0342-power-of-four/) | Easy |
 | [2235-add-two-integers](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2235-add-two-integers/) | Easy |
 | [2409-count-days-spent-together](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2409-count-days-spent-together/) | Easy |
 | [3360-stone-removal-game](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3360-stone-removal-game/) | Easy |
@@ -340,6 +341,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | ------- | ------- |
 | [0089-gray-code](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0089-gray-code/) | Medium |
 | [0190-reverse-bits](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0190-reverse-bits/) | Easy |
+| [0342-power-of-four](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0342-power-of-four/) | Easy |
 | [0401-binary-watch](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0401-binary-watch/) | Easy |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 ## Binary Search Tree
@@ -433,6 +435,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0342-power-of-four](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0342-power-of-four/) | Easy |
 ## Primality Test
 | Problem Name | Difficulty |
 | ------- | ------- |
