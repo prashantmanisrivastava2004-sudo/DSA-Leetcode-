@@ -359,6 +359,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0052-n-queens-ii](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0052-n-queens-ii/) | Hard |
 | [0089-gray-code](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0089-gray-code/) | Medium |
 | [0257-binary-tree-paths](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0257-binary-tree-paths/) | Easy |
 | [0401-binary-watch](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0401-binary-watch/) | Easy |
@@ -452,4 +453,8 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0056-merge-intervals/) | Medium |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0052-n-queens-ii](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0052-n-queens-ii/) | Hard |
 <!---LeetCode Topics End-->
