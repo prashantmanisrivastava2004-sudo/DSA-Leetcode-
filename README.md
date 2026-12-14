@@ -312,6 +312,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0089-gray-code](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0089-gray-code/) | Medium |
 | [0204-count-primes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0204-count-primes/) | Medium |
 | [0258-add-digits](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0258-add-digits/) | Easy |
+| [0263-ugly-number](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0263-ugly-number/) | Easy |
 | [0279-perfect-squares](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0279-perfect-squares/) | Medium |
 | [0342-power-of-four](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0342-power-of-four/) | Easy |
 | [2235-add-two-integers](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2235-add-two-integers/) | Easy |
