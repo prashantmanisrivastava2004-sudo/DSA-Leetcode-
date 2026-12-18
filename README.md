@@ -460,4 +460,8 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0052-n-queens-ii](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0052-n-queens-ii/) | Hard |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0183-customers-who-never-order](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0183-customers-who-never-order/) | Easy |
 <!---LeetCode Topics End-->
