@@ -101,6 +101,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1470-shuffle-the-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1470-shuffle-the-array/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
@@ -156,6 +157,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0409-longest-palindrome](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0409-longest-palindrome/) | Easy |
 | [0606-construct-string-from-binary-tree](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2409-count-days-spent-together/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
@@ -379,6 +381,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0234-palindrome-linked-list](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
