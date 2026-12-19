@@ -4,7 +4,7 @@ public:
         string a = "";
         for(string x: words){
           a += x;
-           if(a == s){
+        if(a == s){
             return true;
         }
         if(a.size() > s.size()){
