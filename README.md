@@ -95,6 +95,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0322-coin-change](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0463-island-perimeter](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0463-island-perimeter/) | Easy |
+| [0598-range-addition-ii](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0598-range-addition-ii/) | Easy |
 | [0717-1-bit-and-2-bit-characters](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0717-1-bit-and-2-bit-characters/) | Easy |
 | [0907-sum-of-subarray-minimums](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1357-apply-discount-every-n-orders/) | Medium |
@@ -318,6 +319,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0279-perfect-squares](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0279-perfect-squares/) | Medium |
 | [0342-power-of-four](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0342-power-of-four/) | Easy |
 | [0507-perfect-number](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0507-perfect-number/) | Easy |
+| [0598-range-addition-ii](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0598-range-addition-ii/) | Easy |
 | [2235-add-two-integers](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2235-add-two-integers/) | Easy |
 | [2409-count-days-spent-together](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2409-count-days-spent-together/) | Easy |
 | [3360-stone-removal-game](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3360-stone-removal-game/) | Easy |
