@@ -80,6 +80,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0014-longest-common-prefix/) | Easy |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0048-rotate-image](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0048-rotate-image/) | Medium |
 | [0056-merge-intervals](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0056-merge-intervals/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0073-set-matrix-zeroes/) | Medium |
@@ -359,6 +360,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
