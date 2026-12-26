@@ -112,6 +112,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -184,6 +185,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [2295-replace-elements-in-an-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -344,6 +346,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2956-find-common-elements-between-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -402,6 +405,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2706-buy-two-chocolates/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
