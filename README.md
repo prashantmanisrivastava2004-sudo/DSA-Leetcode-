@@ -81,6 +81,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0014-longest-common-prefix/) | Easy |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0037-sudoku-solver](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0037-sudoku-solver/) | Hard |
 | [0048-rotate-image](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0048-rotate-image/) | Medium |
 | [0056-merge-intervals](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0056-merge-intervals/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0073-set-matrix-zeroes/) | Medium |
@@ -213,6 +214,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0037-sudoku-solver](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0037-sudoku-solver/) | Hard |
 | [0048-rotate-image](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0048-rotate-image/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0074-search-a-2d-matrix/) | Medium |
@@ -337,6 +339,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0012-integer-to-roman](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0012-integer-to-roman/) | Medium |
+| [0037-sudoku-solver](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0037-sudoku-solver/) | Hard |
 | [0073-set-matrix-zeroes](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
@@ -377,6 +380,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0037-sudoku-solver](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0037-sudoku-solver/) | Hard |
 | [0052-n-queens-ii](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0052-n-queens-ii/) | Hard |
 | [0089-gray-code](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0089-gray-code/) | Medium |
 | [0257-binary-tree-paths](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0257-binary-tree-paths/) | Easy |
@@ -479,6 +483,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0037-sudoku-solver](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0037-sudoku-solver/) | Hard |
 | [0052-n-queens-ii](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0052-n-queens-ii/) | Hard |
 ## Database
 | Problem Name | Difficulty |
@@ -488,4 +493,8 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Dancing Links
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0037-sudoku-solver](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0037-sudoku-solver/) | Hard |
 <!---LeetCode Topics End-->
