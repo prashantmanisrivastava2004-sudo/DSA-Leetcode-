@@ -114,6 +114,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [3364-minimum-positive-sum-subarray](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -429,6 +430,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
