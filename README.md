@@ -105,6 +105,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [1470-shuffle-the-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1470-shuffle-the-array/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
@@ -166,6 +167,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0606-construct-string-from-binary-tree](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2409-count-days-spent-together/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
@@ -346,6 +348,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0409-longest-palindrome](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0409-longest-palindrome/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2956-find-common-elements-between-two-arrays](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
@@ -494,6 +497,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Dancing Links
 | Problem Name | Difficulty |
