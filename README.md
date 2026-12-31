@@ -503,4 +503,8 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0037-sudoku-solver/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
