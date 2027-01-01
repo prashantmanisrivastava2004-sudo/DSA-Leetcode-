@@ -375,6 +375,7 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | [0074-search-a-2d-matrix](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| [0278-first-bad-version](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0278-first-bad-version/) | Easy |
 | [0450-delete-node-in-a-bst](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0669-trim-a-binary-search-tree](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0669-trim-a-binary-search-tree/) | Medium |
 | [0701-insert-into-a-binary-search-tree](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
@@ -507,4 +508,8 @@ My goal is to consistently practice DSA, strengthen my problem-solving skills, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/prashantmanisrivastava2004-sudo/DSA-Leetcode-/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
